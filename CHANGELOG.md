@@ -20,4 +20,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - GitHub Actions CI workflow (PHPCS + syntax check)
 - Composer dev tooling (WPCS, PHPCompatibility)
 
-[1.0.0]: https://github.com/MidasMoradi/wp-enterprise-theme-starter/releases/tag/v1.0.0
+[1.0.0]: https://github.com/midasmoradi/wp-enterprise-theme-starter/releases/tag/v1.0.0
