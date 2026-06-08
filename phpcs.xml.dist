@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ruleset name="WP Enterprise Theme Starter">
+	<description>WordPress Coding Standards for WP Enterprise Theme Starter</description>
+
+	<file>./src</file>
+	<file>./functions.php</file>
+	<file>./header.php</file>
+	<file>./footer.php</file>
+	<file>./index.php</file>
+	<file>./front-page.php</file>
+	<file>./page.php</file>
+	<file>./single.php</file>
+	<file>./404.php</file>
+	<file>./search.php</file>
+	<file>./archive-wpe_portfolio.php</file>
+	<file>./single-wpe_portfolio.php</file>
+	<file>./template-parts</file>
+
+	<rule ref="WordPress">
+		<exclude name="WordPress.Files.FileName"/>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="wpe"/>
+				<element value="WPEnterpriseTheme"/>
+				<element value="WP_ENTERPRISE"/>
+			</property>
+		</properties>
+	</rule>
+
+	<config name="minimum_supported_wp_version" value="6.4"/>
+	<config name="testVersion" value="8.1-"/>
+
+	<arg value="ps"/>
+	<arg name="colors"/>
+	<arg name="extensions" value="php"/>
+</ruleset>

@@ -1,0 +1,21 @@
+/**
+ * Admin styles for theme settings page.
+ */
+
+.wpe-admin-wrap {
+	max-width: 800px;
+}
+
+.wpe-admin-wrap .form-table th {
+	width: 200px;
+	padding-block: 1rem;
+}
+
+.wpe-admin-wrap .form-table td {
+	padding-block: 1rem;
+}
+
+.wpe-admin-wrap .description {
+	margin-top: 0.5rem;
+	color: #646970;
+}

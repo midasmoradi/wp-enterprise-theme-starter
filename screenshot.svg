@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="50%" style="stop-color:#1e1b4b"/>
+      <stop offset="100%" style="stop-color:#0b1120"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f8fafc"/>
+      <stop offset="100%" style="stop-color:#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="72" fill="rgba(15,23,42,0.9)"/>
+  <text x="60" y="48" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="22" font-weight="700">WP Enterprise Theme Starter</text>
+  <rect x="60" y="280" width="200" height="32" rx="16" fill="rgba(34,211,238,0.15)" stroke="rgba(34,211,238,0.3)"/>
+  <text x="80" y="302" fill="#22d3ee" font-family="system-ui,sans-serif" font-size="14">Enterprise WordPress Architecture</text>
+  <text x="600" y="400" fill="url(#title)" font-family="system-ui,sans-serif" font-size="56" font-weight="800" text-anchor="middle">Enterprise WordPress</text>
+  <text x="600" y="470" fill="url(#title)" font-family="system-ui,sans-serif" font-size="56" font-weight="800" text-anchor="middle">Solutions</text>
+  <text x="600" y="530" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">Scalable, secure, and built for performance.</text>
+  <rect x="420" y="580" width="160" height="48" rx="12" fill="#6366f1"/>
+  <text x="500" y="610" fill="#fff" font-family="system-ui,sans-serif" font-size="16" font-weight="600" text-anchor="middle">View Portfolio</text>
+  <rect x="600" y="580" width="180" height="48" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(148,163,184,0.2)"/>
+  <text x="690" y="610" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="16" font-weight="600" text-anchor="middle">Explore Features</text>
+  <text x="600" y="860" fill="#64748b" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">github.com/midasmoradi/wp-enterprise-theme-starter</text>
+</svg>

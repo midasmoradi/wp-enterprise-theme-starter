@@ -1,0 +1,22 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build
+*.log
+*.cache
+
+# WordPress
+wp-config.php
+.htaccess
